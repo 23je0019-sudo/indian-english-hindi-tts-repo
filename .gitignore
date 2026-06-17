@@ -1,0 +1,24 @@
+# Environment / tooling (not part of the repo)
+.venv/
+tools/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+*.key
+secrets*
+
+# Intermediate artifacts (audio lives on HuggingFace, not GitHub)
+work/
+dataset/audio/
+*.bundle
+*.wav
+*.webm
+*.m4a
+*.mp3
+*.opus
+*.part
+*.ytdl
+
+# (dataset/metadata.csv, dataset/README.md, scripts/*.json stay tracked)
