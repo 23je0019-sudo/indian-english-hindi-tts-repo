@@ -1,0 +1,62 @@
+{
+  "hi_sandeep_khush": {
+    "speaker": "Sandeep Maheshwari",
+    "speaker_gender": "male",
+    "language": "hi-IN",
+    "channel": "Sandeep Maheshwari",
+    "url": "https://www.youtube.com/watch?v=LrnynQqYFXo",
+    "title": "Sirf 1 Tareeka Hai Khush Rehne Ka",
+    "license": "Standard YouTube License",
+    "style": "motivational monologue"
+  },
+  "hi_sandeep_comp": {
+    "speaker": "Sandeep Maheshwari",
+    "speaker_gender": "male",
+    "language": "hi-IN",
+    "channel": "Sandeep Maheshwari",
+    "url": "https://www.youtube.com/watch?v=9XGekkdAIrk",
+    "title": "Best Motivational Videos Compilation",
+    "license": "Standard YouTube License",
+    "style": "motivational monologue"
+  },
+  "hi_sandeep_fearless": {
+    "speaker": "Sandeep Maheshwari",
+    "speaker_gender": "male",
+    "language": "hi-IN",
+    "channel": "Sandeep Maheshwari",
+    "url": "https://www.youtube.com/watch?v=Zf2RzRgD3t8",
+    "title": "Be Fearless",
+    "license": "Standard YouTube License",
+    "style": "motivational monologue"
+  },
+  "hi_sandeep_failure": {
+    "speaker": "Sandeep Maheshwari",
+    "speaker_gender": "male",
+    "language": "hi-IN",
+    "channel": "Sandeep Maheshwari",
+    "url": "https://www.youtube.com/watch?v=B_6sVt4h9bY",
+    "title": "The Failure Show",
+    "license": "Standard YouTube License",
+    "style": "motivational monologue"
+  },
+  "en_pronabesh": {
+    "speaker": "Pronabesh Das",
+    "speaker_gender": "male",
+    "language": "en-IN",
+    "channel": "pronabesh das",
+    "url": "https://www.youtube.com/watch?v=NcZJuohSox4",
+    "title": "A Duel in Lucknow - Satyajit Ray (Onscreen Narration)",
+    "license": "Creative Commons Attribution (reuse allowed)",
+    "style": "story narration"
+  },
+  "en_rajshamani_chunk": {
+    "speaker": "Raj Shamani podcast (diarized single speaker)",
+    "speaker_gender": "male",
+    "language": "en-IN",
+    "channel": "Raj Shamani",
+    "url": "https://www.youtube.com/watch?v=YVlWj1LCv54",
+    "title": "Harvard MBA in 100 Minutes (TRS)",
+    "license": "Standard YouTube License",
+    "style": "podcast monologue (diarized)"
+  }
+}
